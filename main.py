@@ -14,7 +14,8 @@ LINE = (
 
 
 def main() -> None:
-    # Gate: UTF-8 text of 1 to 199 characters, not only white space.
+    # Gate: UTF-8 text of 1 to 199 characters, never only white space.
+    # The punchline lands last: we save nothing, on purpose.
     assert LINE.strip() and 1 <= len(LINE) <= 199, len(LINE)
     os.makedirs("/output", exist_ok=True)
     with open("/output/entry.txt", "w", encoding="utf-8") as fh:
