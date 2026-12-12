@@ -7,9 +7,9 @@ exactly as the sealed scorer for this make.fun bounty reads it.
 import os
 
 LINE = (
-    "Restart required to install updates in 10 minutes. "
-    "We waited until your 47 tabs, unsaved draft, and one perfect "
-    "sentence were open. Save everything now, except your dignity."
+    "Restart required in 10 minutes. We chose the exact moment "
+    "your unsaved work finally made sense. Save everything. "
+    "We will not."
 )
 
 
